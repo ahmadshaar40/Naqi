@@ -1,0 +1,26 @@
+.adsItem {
+  padding: 32px 0;background: linear-gradient(90deg, #00B0EC 0%, #136D99 100%);
+border-radius: 16px;
+padding:44px ;
+}
+
+.adsTitle {
+  font-weight: 700;
+  font-size: 35px;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.adsSubtitle {
+  font-weight: 400;
+  font-size: 24px;
+  color: #FFFFFF;
+}
+
+.adsItem2 .adsTitle {
+  text-align: left;
+}
+
+.adsItem2 .adsSubtitle {
+  text-align: left;
+}

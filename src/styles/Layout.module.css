@@ -1,0 +1,9 @@
+
+/* تنسيق الفوتر */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: #aaa;
+  margin-top: 2rem;
+}

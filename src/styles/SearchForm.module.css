@@ -1,0 +1,27 @@
+.searchForm {
+  position: relative;
+  display: inline-block;
+}
+
+.searchInput {
+  width: 428px;
+  height: 40px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  padding-right: 10px;
+  padding-left: 40px; /* اترك مساحة للأيقونة */
+  border-top: 1px solid #D9D9D9;
+  font-size: 16px;
+  gap: 8px;
+  color:#0A1635
+}
+
+.searchIcon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #787879;
+  font-size: 16px;
+  pointer-events: none; /* تجعل الأيقونة غير قابلة للنقر */
+}

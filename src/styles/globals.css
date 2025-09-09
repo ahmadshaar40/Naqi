@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #f6f6f6;
   --foreground: #171717;
 }
 
@@ -20,7 +20,55 @@
 }
 
 body {
-  background: var(--background);
+  background: #f6f6f6;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+main{
+   background: #f6f6f6;
+}
+.maincolor
+{
+  color: #0A1635 !important;
+}
+.secondcolor
+{
+ color: #C00F0C !important;
+}.mainback
+{
+  background: #0A1635 !important;
+}.secondback
+{
+ color: #C00F0C !important;
+}.mainbackspan span
+{
+  background: #0A1635 !important;
+}.secondbackspan span
+{
+ color: #C00F0C !important;
+}.thirdcolor
+{
+color: #303B3D !important;
+}
+
+.sectionTitle {
+  font-weight: 700;
+  font-size: 28px;
+    line-height: 1;
+  color: #0A1635;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.sectionTitle span {
+background: #C00F0C;
+    padding: 10px 10px 17.5px 10px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 1;
+    margin-left: 10px;
+    border-radius: 16px;
 }

@@ -1,0 +1,74 @@
+.carouselWrapper {
+  display: flex;
+
+    gap: 15px;
+}
+
+.mainImage {
+  flex: 1;
+  max-width: 100%;   
+  text-align: center;
+}
+
+.mainImage img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  max-width: 305px;    margin-left: auto;
+  
+}
+
+.thumbImages {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width:84px;
+  text-align: center;
+}
+
+.thumbSlide img {
+  width: 66px;
+  height: 66px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+      margin-left: auto;
+      padding-top: 10px;
+    margin-right: auto;
+}
+
+.thumbSlide.slick-current img {
+  border-color: #007bff; /* Highlight current thumbnail */
+}
+
+
+.carouselWrapper :global(.slick-slider) {
+  direction: ltr !important;
+}
+
+.carouselWrapper :global(.slick-slide) {
+  float: left !important;
+}
+.carouselWrapper
+{
+  direction: ltr;        margin-right: 81px;
+}
+.promain
+{
+  background: #fff;
+         border-radius: 10px;
+    margin-left: auto;
+    width: inherit !important;
+    margin-right: auto;   
+     padding: 53px 75px;  
+        float: right;
+}
+.thumbSlide
+{
+    background: #fff;
+    border-radius: 10px;
+    width: 84px !important;
+    height: 76px;
+    
+}

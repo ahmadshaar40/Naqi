@@ -1,0 +1,53 @@
+.sectionRequest {
+  position: relative;
+ 
+}
+
+.requestImg img {
+  border-radius: 16px;
+  width: 100%;
+}
+
+.requestContent {
+
+  color: #fff; padding: 40px;
+}
+
+.requestSubtitle {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 130%;
+}
+
+.requestPer {
+  font-weight: 900;
+      font-size: 165px;
+}
+
+.requestDesc {
+  font-family: Tajawal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 130%;
+  text-align: center;
+}
+
+.btnRequest {
+  background: #C00F0C;
+  display: block;
+  padding: 11px 0;
+  text-align: center;
+  color: #fff;
+  font-weight: 500;
+  font-size: 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;    margin-top: 45px;
+}
+.requestdiv
+{
+  align-items: center;
+  display: flex;  position: absolute;
+  top:0;
+  height: 100%;
+}

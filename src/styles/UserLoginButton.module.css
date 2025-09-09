@@ -1,0 +1,16 @@
+.userLoginButton {
+  display: flex;
+  align-items: center;
+  gap: 7.5px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 6px 8px;
+}
+
+.userLoginButton span {
+  font-weight: 500;
+  line-height: 130%;
+}

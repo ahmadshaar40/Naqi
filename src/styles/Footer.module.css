@@ -1,0 +1,103 @@
+.footer {
+  padding-top: 122px;
+  background: #0A1635;
+  padding-bottom: 32px;
+}
+
+.footer-desc {
+  font-weight: 400;
+  color: #FFFFFF;
+  font-size: 16px;
+  margin-top: 40px;
+}
+
+.footer-social-title {
+  margin-top: 30px;
+  font-weight: 500;
+  font-size: 20px;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+}
+
+.footer-social ul {
+  -webkit-column-count: 3;
+  -moz-column-count: 3;
+  column-count: 3;
+}
+
+.footer-social ul li {
+  margin-left: 10px;
+  margin-bottom: 15px;
+}
+
+.footer-ul ul li a {
+  font-weight: 500;
+  font-size: 15px;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+.footer-ul ul li 
+{
+  margin-bottom: 10px;
+}
+.footer-title {
+  font-family: Tajawal, sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #FFFFFF;
+}
+
+.footer-last {
+  text-align: left;
+}
+
+.download-apps ul li:first-child {
+  margin-bottom: 15px;
+}
+
+.footer-help ul li:first-child a {
+    background: #FFFFFF;
+    padding: 13px 50px;
+    color: #0A1635;
+text-decoration: none;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 32px;
+ 
+ border-radius: 10px;
+
+}
+
+.footer-help ul li:last-child a {
+    padding: 11px 17.5px;
+    background: #FFFFFF;
+    display: inline-block;
+    border-radius: 10px;
+}
+.footer ul{
+  list-style: none;
+  padding-right: 0;
+}
+.footer-social ul{
+  display: inline-block;
+}
+.download-apps  a{
+  display: block;
+}
+.download-apps a img{
+  margin-right: auto;
+}
+.footer-help .footer-title
+{
+  text-align: right;
+}
+.footer-cards
+{
+  padding: 16px 0;background: #0A1635;
+border-top: 0.5px solid #FFFFFF
+}
+.footer-cards img{
+      margin-left: auto;
+    margin-right: auto;
+}

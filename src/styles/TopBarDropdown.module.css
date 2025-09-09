@@ -1,0 +1,25 @@
+.dropdownCustom {
+  width: 144px;
+  height: 40px;
+  border-radius:8px;
+  border: 1px solid #ccc;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 500;
+  font-size: 16px;
+  color: #0A1635;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.dropdownMenuCustom {
+  width: auto;
+  border-radius: 8px;
+  padding: 4px 0;
+  font-weight: 500;
+  font-size: 16px;
+  color: #0A1635;
+  background-color: #fff;
+}

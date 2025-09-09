@@ -1,0 +1,32 @@
+.ratingList {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  gap: 10px;
+  margin: 0;
+  margin-top: 10px;
+}
+
+.stars li {
+  display: flex;
+  gap: 2px;
+}
+
+.star {
+  color: transparent; /* الافتراضي: فارغة */
+}
+
+.starFilled {
+  color: #186F9A; /* النجوم الممتلئة */
+}
+
+.ratingNumber {
+  color: #787879;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.reviewCount {
+  color: #787879;
+}
