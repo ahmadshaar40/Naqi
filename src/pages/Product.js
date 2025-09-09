@@ -5,7 +5,7 @@ import styles from "../styles/Product.module.css";
 import Rating from "../components/Rating";
 import PriceTag from "../components/PriceTag";
 import InstallmentBox from "../components/InstallmentBox";
-
+import Delivery from "@/components/Delivery";
 const ProductCarousel = dynamic(
   () => import("../components/ProductCarousel"),
   { ssr: false }
@@ -56,7 +56,7 @@ export default function Product() {
   offer="15% خصم"
 />
       <InstallmentBox />
-
+   <Delivery />
           </div>
 
         
