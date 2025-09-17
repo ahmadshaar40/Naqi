@@ -6,6 +6,9 @@ import Rating from "../components/Rating";
 import PriceTag from "../components/PriceTag";
 import InstallmentBox from "../components/InstallmentBox";
 import Delivery from "@/components/Delivery";
+import ProductActions from "@/components/ProductActions";
+import ProductSpecifications from "@/components/ProductSpecifications";
+import SubscribeBox from '@/components/SubscribeBox';
 const ProductCarousel = dynamic(
   () => import("../components/ProductCarousel"),
   { ssr: false }
@@ -57,14 +60,25 @@ export default function Product() {
 />
       <InstallmentBox />
    <Delivery />
-          </div>
+   <ProductActions 
+     onAddToCart={(qty) => alert(`تمت إضافة ${qty} للسلّة`)}
+     onBuyNow={(qty) => alert(`شراء الآن: كمية ${qty}`)}
+   />
 
+ 
+          </div>
+       
         
       
         </div>
+          
         </div>
       
       </section>
+      <ProductSpecifications />
+      <SubscribeBox />
     </Layout>
+                      
+
   );
 }

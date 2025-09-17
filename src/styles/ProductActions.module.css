@@ -1,0 +1,84 @@
+.wrapper {
+  margin-top: 16px;
+}
+
+.qtyRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.qtyBtn {
+  width: 40px;
+  height: 36px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  border-radius: 8px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.qtyValue {
+  min-width: 48px;
+  text-align: center;
+  padding: 6px 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.actionRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  
+}
+
+.addToCart {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  border: none;
+  background: #00CE9A;
+  color: #ffffff;
+  border-radius: 10px;
+}
+
+.addToCart img {
+  width: 18px;
+  height: 18px;
+}
+
+.buyNow {
+  flex: 1;
+  height: 44px;
+  border: none;
+  background: #C00F0C;
+  color: #ffffff;
+  border-radius: 10px;
+}
+
+.linksRow {
+  display: flex;
+  gap: 16px;
+}
+
+.linkBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  color: #186F9A;
+}
+
+.linkBtn img {
+  width: 18px;
+  height: 18px;
+  color: #186F9A;
+}
+
+
